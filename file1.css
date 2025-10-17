@@ -1,0 +1,14 @@
+body{
+    background-color:slategrey;
+}
+h1{
+    font-size: 50px;
+}
+p{
+    font-size: 40px;
+}
+button{
+    background-color: black;
+    color:white;
+    font-size: 30px;
+}
